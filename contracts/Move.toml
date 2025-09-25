@@ -1,0 +1,9 @@
+[package]
+name = "ChatterPay"
+version = "0.1.0"
+
+[addresses]
+ChatterPay = "0x8541b65e57d7744df2e81ace0c3e23fe598f77063fc8d2829a62726a8a7a29df" # replaced 0xcafe
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "mainnet" }
